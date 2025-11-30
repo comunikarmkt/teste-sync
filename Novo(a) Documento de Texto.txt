@@ -1,0 +1,9 @@
+PS C:\Users\DEV> netstat -ano | findstr ".3389"
+  TCP    0.0.0.0:3389           0.0.0.0:0              LISTENING       1216
+  TCP    [::]:3389              [::]:0                 LISTENING       1216
+  UDP    0.0.0.0:3389           *:*                                    1216
+  UDP    [::]:3389              *:*                                    1216
+PS C:\Users\DEV> netstat -ano | findstr ".445"
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+  TCP    192.168.3.137:55534    192.168.3.10:445       ESTABLISHED     4
+  TCP    [::]:445               [::]:0                 LISTENING       4
